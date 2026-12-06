@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Data: the app ships data/gtd_cleaned.parquet (built by scripts/build_data.py).
+# The 50 MB source CSV stays out of git; keep a copy next to app.py to rebuild.
+global_cleaned.csv
+
+# Local dev tooling config only (no [project].dependencies); excluded so Streamlit
+# Community Cloud resolves dependencies unambiguously from requirements.txt.
+pyproject.toml
+
+# Test output
+test-results/
+tests/e2e/screenshots/
+
+# Local Streamlit secrets & env
+.streamlit/secrets.toml
+.env

@@ -1,0 +1,28 @@
+[theme]
+base = "dark"
+primaryColor = "#38BDF8"
+backgroundColor = "#050C18"
+secondaryBackgroundColor = "#071122"
+textColor = "#F8FAFC"
+# Zero-yellow mandate: Streamlit injects its theme palette as CSS variables (e.g. on the hidden cross-filter
+# bridge component), so its default yellow / orange / gold palettes are replaced with the AEGIS blue family.
+chartCategoricalColors = ["#38BDF8", "#0EA5E9", "#A78BFA", "#2DD4BF", "#F43F5E", "#6366F1", "#7DD3FC", "#14B8A6", "#FB7185", "#94A3B8"]
+chartSequentialColors = ["#E0F2FE", "#BAE6FD", "#7DD3FC", "#38BDF8", "#0EA5E9", "#0284C7", "#0369A1", "#075985", "#0C4A6E", "#082F49"]
+chartDivergingColors = ["#9F1239", "#E11D48", "#F43F5E", "#FDA4AF", "#E2E8F0", "#BAE6FD", "#38BDF8", "#0EA5E9", "#0284C7", "#075985"]
+yellowColor = "#38BDF8"
+yellowBackgroundColor = "rgba(56, 189, 248, 0.16)"
+yellowTextColor = "#7DD3FC"
+orangeColor = "#A78BFA"
+orangeBackgroundColor = "rgba(167, 139, 250, 0.16)"
+orangeTextColor = "#C4B5FD"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+# Serves ./static at /app/static: the bundled fonts load once and are cached by the browser
+# instead of being inlined into the CSS that Streamlit resends on every rerun.
+enableStaticServing = true
